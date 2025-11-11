@@ -1,0 +1,32 @@
+.form-input {
+  display: block;
+  width: 100%;
+  padding: 0.625rem 0.75rem 0.625rem 2.25rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: #111827;
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  outline: none;
+}
+
+.form-input:focus {
+  border-color: transparent;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.5);
+}
+
+.form-input-password {
+  border-color: #e5e7eb;
+  padding-right: 2.5rem;
+}
+
+/* Désactive le style de validation du navigateur */
+.form-input:invalid {
+  box-shadow: none;
+  border-color: #d1d5db;
+}
+
+.form-input-password:invalid {
+  border-color: #e5e7eb;
+}
